@@ -1,0 +1,4 @@
+facebook-business>=24.0.0
+mcp>=1.27.1
+python-dotenv>=1.0.1
+requests>=2.34.2

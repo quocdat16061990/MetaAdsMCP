@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Ads MCP"
+  short_description: "Manage Meta Ads with MCP."
+  default_prompt: "Use the meta-ads MCP server to report campaign status, manage campaigns, fetch insights, and send Telegram updates."

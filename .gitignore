@@ -1,0 +1,14 @@
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+reports/
+credentials.json
+client_secret*.json
+*token*
+*secret*
+*credential*
+*.log
